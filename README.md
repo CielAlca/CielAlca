@@ -4,11 +4,11 @@
   <br><br>
 
   <p>
-    <a href="https://www.linkedin.com/in/claudia-alca-bejar"><img src="https://img.shields.io/badge/LinkedIn-Claudia%20Alca-111827?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:claudiaalca78@gmail.com"><img src="https://img.shields.io/badge/Email-claudiaalca78%40gmail.com-DB2777?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://xn--alda-xpa.ar"><img src="https://img.shields.io/badge/Startup-AlD%C3%ADa%20Health%20(ald%C3%ADa.ar)-111827?style=flat-square&logo=amazonaws&logoColor=white" alt="AlDía Health" /></a>
-    <a href="https://www.dicsys.ai/certificates/d0ded8b0-8637-4626-bee2-2044fca021c2"><img src="https://img.shields.io/badge/Credential-Dicsys%20Certified%20Data%20Engineer-EC4899?style=flat-square&logo=databricks&logoColor=white" alt="Dicsys Certified Data Engineer" /></a>
-    <a href="https://drive.google.com/drive/folders/1zgXqkaefVDfinLjNlo524QMO1R1eqlIW?usp=sharing"><img src="https://img.shields.io/badge/Credentials-Certificates%20Portfolio-111827?style=flat-square&logo=googledrive&logoColor=white" alt="Certificates Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/claudia-alca-bejar"><img src="https://img.shields.io/badge/LinkedIn-Claudia%20Alca-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:claudiaalca78@gmail.com"><img src="https://img.shields.io/badge/Email-claudiaalca78%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://xn--alda-xpa.ar"><img src="https://img.shields.io/badge/Startup-AlD%C3%ADa%20Health%20(ald%C3%ADa.ar)-1E3A8A?style=flat-square&logo=amazonaws&logoColor=white" alt="AlDía Health" /></a>
+    <a href="https://www.dicsys.ai/certificates/d0ded8b0-8637-4626-bee2-2044fca021c2"><img src="https://img.shields.io/badge/Credential-Dicsys%20Certified%20Data%20Engineer-2563EB?style=flat-square&logo=databricks&logoColor=white" alt="Dicsys Certified Data Engineer" /></a>
+    <a href="https://drive.google.com/drive/folders/1zgXqkaefVDfinLjNlo524QMO1R1eqlIW?usp=sharing"><img src="https://img.shields.io/badge/Credentials-Certificates%20Portfolio-334155?style=flat-square&logo=googledrive&logoColor=white" alt="Certificates Portfolio" /></a>
   </p>
 </div>
 
