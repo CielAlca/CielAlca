@@ -16,15 +16,11 @@
 
 ### Executive Summary
 
-<img align="right" src="./gif_about.gif" alt="Engineering & Coding" width="230" />
-
 **Systems Analyst** (*UTN – Facultad Regional Córdoba*), advanced **Information Systems Engineering** student, and **B.Sc. in Artificial Intelligence** student combining production cloud/backend leadership, enterprise data engineering, and scientific research:
 
 - **Cloud, Backend & Applied AI in Production:** **Co-founder & CTO at [AlDía Health (`aldía.ar`)](https://xn--alda-xpa.ar)** (*NAVES Argentina 2026 Fellow — IAE Business School*). Architecting governed **AWS** infrastructure with **Terraform**, DevSecOps CI/CD pipelines, polyglot **Node.js + Python** microservices, and clinical voice biomarker extraction (`praat-parselmouth`, `Librosa`, **Pydantic**) for a 100-patient clinical pilot.
 - **Data Engineering & Business Intelligence:** **Dicsys Certified Data Engineer** & Data Analytics graduate (*Dicsys Data League*). Designing end-to-end **Medallion Lakehouse** pipelines (**PySpark**, **Delta Lake**, **Apache Airflow**, **dbt**, **Google BigQuery**, **PostgreSQL**) and governed semantic layers (**Power BI / DAX**, **Looker / LookML**, **MicroStrategy**).
 - **Scientific R&D & Agentic Engineering:** **R&D Research Fellow** at **UTN-FRC** (`2026–2029`, Res. `45/25`), developing **Multi-Agent Systems (MAS)** and parallel predator-prey computational simulations (**Lotka-Volterra**) in **Python** and **MATLAB**, alongside local quantized LLM workflows (**Ollama**, **Anthropic Claude**, **MCP**, **Spec-Driven Development**).
-
-<br clear="right" />
 
 <details>
   <summary><strong>🇦🇷 Ver resumen ejecutivo en Español</strong></summary>
@@ -81,7 +77,5 @@
 ---
 
 <div align="center">
-  <img src="./despedida_gif.gif" alt="Thanks for visiting" height="85" />
-  <br>
   <sub>Open to <strong>Data Engineering</strong>, <strong>AI / ML Engineering</strong>, <strong>Cloud &amp; Backend Architecture</strong>, and <strong>R&amp;D collaborations</strong> · Córdoba, Argentina (Remote / Hybrid)</sub>
 </div>
