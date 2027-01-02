@@ -37,30 +37,6 @@
 
 ---
 
-### Flagship Production & Proprietary Platforms (Visual Showcases)
-
-> *Full source code for commercial/proprietary platforms is maintained in private repositories; explore the public architecture case studies, ADRs, and multi-role product interfaces below.*
-
-| [**AlDía Health (`aldia-health`)**](https://github.com/CielAlca/aldia-health) · [Live: `aldía.ar`](https://xn--alda-xpa.ar) | [**Fletado (`fletado-app`)**](https://github.com/CielAlca/fletado-app) · On-Demand Urban Freight |
-| :--- | :--- |
-| <a href="https://github.com/CielAlca/aldia-health"><img src="./assets/aldia-web-paciente.webp" alt="AlDía Health Platform" width="100%" /></a> | <a href="https://github.com/CielAlca/fletado-app"><img src="./assets/fletado-demo-roles.webp" alt="Fletado Web and Mobile Platform" width="100%" /></a> |
-| <a href="https://github.com/CielAlca/aldia-health"><img src="./assets/aldia-aws-arquitectura.webp" alt="AlDía AWS Serverless Architecture" width="100%" /></a> | <a href="https://github.com/CielAlca/fletado-app"><img src="./assets/fletado-arquitectura-3capas.webp" alt="Fletado 3-Tier Architecture" width="100%" /></a> |
-| **Co-founder & CTO** · AWS Serverless FinOps (`-99.5%` cost), CloudFront + WAFv2, envelope `AES-256-GCM`, **Google Gemini API & Live** (*Andy*, 17 ABAC tools), Praat voice DSP, **245 OpenAPI routes** & **19 Prisma tables**. `🔒 Private IP` | **Backend & QA Engineering** · React Native (**Expo 54 + TypeScript**), **Node.js / Express 5** JWT REST API, **PostgreSQL 15** atomic bookings, OSRM routing, **32/32 User Stories (105 SP)** & **990 automated tests**. `🔒 Private IP` |
-
----
-
-### Technical Architecture & Stack
-
-| Domain | Technologies & Engineering Practices |
-| :--- | :--- |
-| **Core Languages** | ![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/Advanced_SQL-0F172A?style=flat-square&logo=postgresql&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript_%2F_JS-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB_Parallel-0076A8?style=flat-square) ![Bash](https://img.shields.io/badge/Bash_%2F_Linux-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **Data Engineering & Lakehouse** | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square&logo=deltalake&logoColor=white) ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) ![BigQuery](https://img.shields.io/badge/Google_BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%2F_Neon-316192?style=flat-square&logo=postgresql&logoColor=white) |
-| **AI, ML, Vision, NLP & Voice** | ![Gemini & Claude](https://img.shields.io/badge/Gemini_Live_%26_Claude_APIs-1E3A8A?style=flat-square) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![SBERT](https://img.shields.io/badge/Sentence--BERT_%26_NLP-2563EB?style=flat-square) ![Vision](https://img.shields.io/badge/Computer_Vision_(Fiji_%2F_CLAHE)-0F172A?style=flat-square) ![MCP](https://img.shields.io/badge/MCP_%26_Ollama-334155?style=flat-square) ![Audio DSP](https://img.shields.io/badge/Praat_%2F_Librosa_%2F_Pydantic-0284C7?style=flat-square) |
-| **Cloud, IaC & DevSecOps** | ![AWS](https://img.shields.io/badge/AWS_(Lambda%2C_CloudFront%2C_WAF%2C_EC2%2C_S3%2C_KMS)-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform_IaC-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker_(Multi--Stage_%26_non--root)-2496ED?style=flat-square&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/GitHub_Actions_%26_GitLab_DevSecOps-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Green Software](https://img.shields.io/badge/ISO%2FIEC_21031_(SCI)-15803D?style=flat-square) |
-| **Backend, Web & Quality** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js_%2F_Express_%2F_Prisma-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![GoF](https://img.shields.io/badge/Clean_Architecture_%26_GoF_Patterns-1E3A8A?style=flat-square) ![React & Astro](https://img.shields.io/badge/Astro_%2F_React_%2F_Expo-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Testing](https://img.shields.io/badge/Pytest_TDD_%2F_Playwright-43B02A?style=flat-square&logo=pytest&logoColor=white) |
-| **BI & Semantic Layers** | ![Power BI](https://img.shields.io/badge/Power_BI_(DAX_%26_M)-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Looker](https://img.shields.io/badge/Looker_Studio_(RLS)_%26_LookML-4285F4?style=flat-square&logo=looker&logoColor=white) ![MicroStrategy](https://img.shields.io/badge/MicroStrategy-D9232E?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-
----
 
 ### Open-Source Repositories & Engineering Showcases
 
